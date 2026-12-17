@@ -1,0 +1,6 @@
+{
+  "name": "Ruzba — Personal Student Website",
+  "description": "A modern, minimal personal introduction website for Ruzba, a university student exploring software engineering, human-centered design, and thoughtful digital systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
